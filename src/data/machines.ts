@@ -42,7 +42,7 @@ export const MACHINES: Machine[] = [
     name: { en: 'T-800 Mix Value Note Counting Machine', hi: 'T-800 मिक्स वैल्यू नोट गिनने की मशीन' },
     short: { en: 'Totals mixed ₹10–₹500 notes in one pass, UV/MG/IR/MT.', hi: '₹10 से ₹500 तक के मिले-जुले नोटों का कुल जोड़ एक बार में, UV/MG/IR/MT जांच।' },
     type: { en: 'Mix value counter', hi: 'मिक्स वैल्यू काउंटर' },
-    title: { en: 'T-800 Mix Value Note Counting Machine – Price ₹24,990', hi: 'T-800 मिक्स वैल्यू नोट गिनने की मशीन – कीमत ₹24,990' },
+    title: { en: 'Mix Value Note Counting Machine T-800 – ₹24,990, Delhi', hi: 'T-800 मिक्स वैल्यू नोट गिनने की मशीन – कीमत ₹24,990' },
     description: {
       en: 'T-800 mix value counting machine: totals mixed notes in one pass, UV/MG/IR/MT fake note detection, 1,200 notes/min. MRP ₹24,990. Free demo in Delhi NCR.',
       hi: 'T-800 मिक्स वैल्यू मशीन: मिले-जुले नोटों का कुल एक बार में, UV/MG/IR/MT से नकली नोट की जांच, 1,200 नोट/मिनट। MRP ₹24,990। दिल्ली NCR में फ्री डेमो।',
@@ -166,7 +166,7 @@ export const MACHINES: Machine[] = [
     name: { en: 'Kores Kashpro Bundle Note Counting Machine', hi: 'कोरस कैशप्रो बंडल नोट गिनने की मशीन' },
     short: { en: 'Floor-model vacuum bundle counter for banks.', hi: 'बैंकों के लिए फ्लोर मॉडल वैक्यूम बंडल काउंटर।' },
     type: { en: 'Bundle note counter', hi: 'बंडल नोट काउंटर' },
-    title: { en: 'Kores Kashpro Bundle Note Counting Machine – Price', hi: 'कोरस कैशप्रो बंडल नोट गिनने की मशीन – कीमत' },
+    title: { en: 'Bundle Note Counting Machine Delhi – Kores Kashpro Price', hi: 'कोरस कैशप्रो बंडल नोट गिनने की मशीन – कीमत' },
     description: {
       en: 'Kores Kashpro floor-model bundle note counting machine: vacuum counting of stapled bundles, 100 notes in about 4 seconds. For banks. Price on request.',
       hi: 'कोरस कैशप्रो फ्लोर मॉडल बंडल नोट काउंटर: स्टेपल लगी गड्डी की वैक्यूम गिनती, 100 नोट लगभग 4 सेकंड में। बैंकों के लिए। कीमत के लिए कॉल करें।',
@@ -203,7 +203,7 @@ export const MACHINES: Machine[] = [
     name: { en: 'Kores iH110 Note Sorting Machine (Dual CIS)', hi: 'कोरस iH110 नोट सॉर्टिंग मशीन (डुअल CIS)' },
     short: { en: 'Dual CIS sorter with fitness sorting and serial capture.', hi: 'डुअल CIS सॉर्टर, फिटनेस सॉर्टिंग और सीरियल नंबर रिकॉर्ड।' },
     type: { en: 'Note sorting machine (CIS)', hi: 'नोट सॉर्टिंग मशीन (CIS)' },
-    title: { en: 'Kores iH110 Note Sorting Machine, Dual CIS – Price', hi: 'कोरस iH110 नोट सॉर्टिंग मशीन, डुअल CIS – कीमत' },
+    title: { en: 'Note Sorting Machine Delhi – Kores iH110 Dual CIS Price', hi: 'कोरस iH110 नोट सॉर्टिंग मशीन, डुअल CIS – कीमत' },
     description: {
       en: 'Kores iH110 note sorting machine with dual CIS, MG, UV and IR detection, fitness sorting and serial number capture, 40 currencies. For bank branches.',
       hi: 'कोरस iH110 नोट सॉर्टिंग मशीन: डुअल CIS, MG, UV, IR जांच, फिटनेस सॉर्टिंग, सीरियल नंबर रिकॉर्ड, 40 करेंसी। बैंक शाखाओं के लिए।',

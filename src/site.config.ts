@@ -11,8 +11,14 @@ export const CONTACT = {
 export const store = {
   '@type': 'Store',
   '@id': SITE + '/#store',
-  name: SITE_NAME,
+  // Keep this name the same as the Google Business Profile and the board at the office.
+  name: 'Infinite Solutions – Note Counting Machines',
+  alternateName: ['Infinite Solutions', SITE_NAME],
   legalName: 'Infinite Solutions',
+  description: 'Currency, cash, mix value and bundle note counting machines with fake note detection: sales, demo and service in Delhi NCR since 2001.',
+  keywords: 'currency counting machine Delhi, note counting machine Delhi, cash counting machine, mix value note counting machine, bundle note counting machine, loose note counting machine, fake note detector machine, note sorting machine, Kores, Pacific International',
+  geo: { '@type': 'GeoCoordinates', latitude: 28.6289, longitude: 77.0817 },
+  hasMap: 'https://www.google.com/maps/search/?api=1&query=Vishwadeep+Building+Janakpuri+District+Centre+New+Delhi+110058',
   taxID: '07AFEPB0340P1ZO',
   url: SITE + '/',
   telephone: CONTACT.phones,
@@ -35,7 +41,7 @@ export const store = {
     addressRegion: 'Delhi',
     addressCountry: 'IN',
   },
-  areaServed: ['Delhi', 'Gurgaon', 'Noida', 'Faridabad', 'Ghaziabad'],
+  areaServed: ['New Delhi', 'Delhi', 'Janakpuri', 'West Delhi', 'Gurgaon', 'Noida', 'Faridabad', 'Ghaziabad', 'Delhi NCR'],
   brand: [
     { '@type': 'Brand', name: 'Kores' },
     { '@type': 'Brand', name: 'Pacific International' },
@@ -57,7 +63,8 @@ export const returnPolicy = {
 export const publisher = {
   '@type': 'Organization',
   '@id': SITE + '/#org',
-  name: SITE_NAME,
+  name: 'Infinite Solutions',
+  alternateName: SITE_NAME,
   legalName: 'Infinite Solutions',
   url: SITE + '/',
   logo: { '@type': 'ImageObject', url: SITE + '/icon-512.png', width: 512, height: 512 },

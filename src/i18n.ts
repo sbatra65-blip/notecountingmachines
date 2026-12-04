@@ -51,9 +51,9 @@ export const UI = {
 // Text for the near-me page in each language.
 export const NEAR = {
   en: {
-    title: 'Note Counting Machine Near Me – Dealer in Delhi NCR | Demo',
-    desc: 'Note counting machine dealer near you in Delhi NCR: Janakpuri, New Delhi. Free demo and service at your shop in Delhi, Gurgaon, Noida, Faridabad, Ghaziabad.',
-    h1: 'Note counting machine near me: dealer, demo and service in Delhi NCR',
+    title: 'Currency Counting Machine Near Me in Delhi | Infinite Solutions',
+    desc: 'Currency, cash & note counting machine dealer near you: Infinite Solutions, Janakpuri, New Delhi. Free demo and service in Delhi, Gurgaon, Noida, Faridabad, Ghaziabad.',
+    h1: 'Currency and note counting machine near me: Infinite Solutions, Delhi NCR',
     answer: 'To buy a note counting, cash counting or mix value counting machine near you, visit our office at Janakpuri District Centre, New Delhi, or book a free demo at your shop or office anywhere in Delhi, Gurgaon, Noida, Faridabad and Ghaziabad.',
     visit: 'Our address', hours: 'Monday–Saturday, 10 am to 6 pm · Sunday closed', map: 'Get directions on Google Maps',
     areasH: 'Where we give demos, delivery and service', city: 'City', where: 'Areas', machinesH: 'Machines in stock', quote: 'Book a free demo',
@@ -73,7 +73,7 @@ export const NEAR = {
     ],
   },
   hi: {
-    title: 'नोट गिनने की मशीन मेरे पास – दिल्ली NCR डीलर | डेमो',
+    title: 'नोट गिनने की मशीन मेरे पास – दिल्ली | इनफिनिट सॉल्यूशंस',
     desc: 'दिल्ली NCR में नोट गिनने की मशीन के डीलर: जनकपुरी, नई दिल्ली। दिल्ली, गुड़गांव, नोएडा, फरीदाबाद, गाज़ियाबाद में दुकान पर फ्री डेमो और सर्विस।',
     h1: 'मेरे पास नोट गिनने की मशीन: दिल्ली NCR में डीलर, डेमो और सर्विस',
     answer: 'नोट गिनने की मशीन, कैश काउंटिंग मशीन और मिक्स वैल्यू मशीन खरीदने के लिए हमारा ऑफिस जनकपुरी डिस्ट्रिक्ट सेंटर, नई दिल्ली में है, और हम दिल्ली, गुड़गांव, नोएडा, फरीदाबाद और गाज़ियाबाद में आपकी दुकान या ऑफिस पर फ्री डेमो देते हैं।',
