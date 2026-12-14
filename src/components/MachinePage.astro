@@ -1,6 +1,7 @@
 ---
 // One product page in any language from src/i18n.ts. Used by /machines/[slug]/, /hi/machines/[slug]/, /pa/machines/[slug]/.
 import Base from '../layouts/Base.astro';
+import Icon from './Icon.astro';
 import { MACHINES, machinePath, inr, tr, type Machine } from '../data/machines';
 import { UI, LANGS, LANG_LIST, type Lang } from '../i18n';
 import { SITE, store, publisher, returnPolicy } from '../site.config';
@@ -89,9 +90,9 @@ const phones = [['+918826035757', '88260 35757'], ['+918826035858', '88260 35858
         {m.price ? <>{`${L.mrp} ${inr(m.price)} `}<span style="font-family:'Public Sans',sans-serif;font-weight:500;font-size:15px;color:#52677C">{L.incl}</span></> : L.onRequest}
       </div>
       <ul style="margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;color:#1F6B45;font-weight:600">
-        <li>✓ {m.warrantyOnsite ? L.warrantyOn : L.warrantyMf}</li>
-        <li>✓ {L.gst}</li>
-        <li>✓ {L.updates}</li>
+        <li class="ic-host" style="display:inline-flex;align-items:center;gap:6px"><Icon name="shield-check" size={18} />{m.warrantyOnsite ? L.warrantyOn : L.warrantyMf}</li>
+        <li class="ic-host" style="display:inline-flex;align-items:center;gap:6px"><Icon name="receipt" size={18} />{L.gst}</li>
+        <li class="ic-host" style="display:inline-flex;align-items:center;gap:6px"><Icon name="refresh-cw" size={18} />{L.updates}</li>
       </ul>
       <div style="background:#FFFFFF;border:1.5px solid #0B1F33;border-radius:12px;padding:14px 18px;display:flex;flex-direction:column;gap:8px">
         <span style="font-weight:600;color:#33475B">{L.call}</span>

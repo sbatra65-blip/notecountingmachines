@@ -1,0 +1,8 @@
+---
+// Animated line icon (Lucide shapes, CSS motion in src/styles/anim-icons.css).
+// It moves while its nearest .ic-host parent is hovered or focused, and for a moment when it scrolls into view.
+import ICONS from '../data/anim-icons.json';
+interface Props { name: keyof typeof ICONS; size?: number; color?: string; stroke?: number; label?: string }
+const { name, size = 20, color = 'currentColor', stroke = 2, label } = Astro.props;
+---
+<svg class={`ic a-${name}`} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} stroke-width={stroke} stroke-linecap="round" stroke-linejoin="round" style="flex:none;overflow:visible" role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : 'true'} set:html={ICONS[name]} />

@@ -4,6 +4,7 @@ import Footer from '../components/Footer.astro';
 import { SITE, SITE_NAME } from '../site.config';
 import { LANGS, type Alternates, type Lang } from '../i18n';
 import '../styles/global.css';
+import '../styles/anim-icons.css';
 
 interface Props {
   title: string;
@@ -71,5 +72,6 @@ const ld = JSON.stringify({ '@context': 'https://schema.org', '@graph': schema }
     });
   }
 </script>
+<script is:inline src="/js/icons.js" defer></script>
 </body>
 </html>
