@@ -40,7 +40,7 @@ The form fields map to SEO features automatically:
 | Product | Machine card promoted at the end of the post |
 | Category / Language | Topic pages under `/blog/category/…`, Hindi posts get `lang="hi"` |
 
-News posts get `NewsArticle` schema, guides get `BlogPosting`, both get breadcrumbs. `/rss.xml` and `/sitemap-index.xml` update on every build.
+News posts get `NewsArticle` schema, guides get `BlogPosting`, both get breadcrumbs. `/rss.xml` and `/sitemap.xml` update on every build (one sitemap only; pages without a real change date get no `lastmod`).
 
 ## 4. Rules for counterfeit news and images (read before posting)
 
